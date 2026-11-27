@@ -2,7 +2,7 @@
 
 IT & software engineer in Cairo. I build software, automate work and solve IT problems, and I take on different freelance projects.
 
-**Portfolio:** [haithameldesouky.com](https://haithameldesouky.com) · **Email:** [hello@haithameldesouky.com](mailto:hello@haithameldesouky.com) · **Behance:** [behance.net/haithameldesou](https://www.behance.net/haithameldesou)
+**Portfolio:** [haithameldesouky.com](https://haithameldesouky.com) · **Email:** [contact@haithameldesouky.com](mailto:contact@haithameldesouky.com) · **Behance:** [behance.net/haithameldesou](https://www.behance.net/haithameldesou)
 
 ## Selected projects
 
